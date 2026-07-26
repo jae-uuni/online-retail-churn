@@ -1,0 +1,12 @@
+requirements = '''pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+streamlit
+joblib
+'''
+
+with open(f'{base}/requirements.txt', 'w') as f:
+    f.write(requirements)
+print("requirements.txt 저장 완료")
